@@ -6,6 +6,6 @@
 
 Используйте Python 3.12 и зависимости из `requirements.txt` (Django 5.1.1). Создайте окружение: `python3.12 -m venv venv` на macOS/Linux или `py -3.12 -m venv venv` на Windows. После активации проверьте `python --version` и выполните `python -m pip install -r requirements.txt`.
 
-Перед запуском выполните `python blogicum/manage.py migrate`. При желании загрузите фикстуры: `python blogicum/manage.py loaddata db.json`. Запуск проекта: `python blogicum/manage.py runserver`.
+Перед запуском выполните `python blogicum/manage.py migrate`. Для заполнения сайта создайте администратора командой `python blogicum/manage.py createsuperuser` и добавьте категории через /admin/. Запуск проекта: `python blogicum/manage.py runserver`.
 
 Команда `python -m pytest` запускает тесты третьей части; они должны пройти после выполнения текущего задания.
